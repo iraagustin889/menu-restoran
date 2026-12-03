@@ -11,15 +11,16 @@
 
 ---
 
-## Ringkasan Fitur
+## Ringkasan Pemenuhan Kriteria Praktikum
 
-API Menu Restoran ini memiliki fitur berikut:
-
-- **Autentikasi** menggunakan Laravel Sanctum (register, login, profile, logout)
-- **Otorisasi** berupa pembatasan hak akses token dan pengecekan kepemilikan data
-- **CRUD menu restoran** (tambah, lihat, ubah, hapus)
-- **Validasi input** dengan respons error berformat JSON
-- **Pengujian** secara manual (HTTPie) dan otomatis (unit test dan integration test)
+| No | Kriteria | Status | Ringkasan Implementasi |
+|---|---|---|---|
+| 1 | Autentikasi | Terpenuhi | Laravel Sanctum dengan endpoint `/api/register`, `/api/login`, `/api/profile`, `/api/logout` dan middleware `auth:sanctum`. |
+| 2 | Otorisasi | Terpenuhi | Pembatasan hak akses token (token abilities) dan pengecekan kepemilikan data (ownership). |
+| 3 | CRUD (BREAD) | Terpenuhi | Browse, Read, Edit, Add, Delete pada data menu restoran melalui `MenuController`. |
+| 4 | Validasi | Terpenuhi | Validasi input pada register, login, tambah dan ubah menu, dengan respons `422` berformat JSON. |
+| 5 | Unit Testing | Terpenuhi | Pengujian fungsi pengecekan kepemilikan pada `tests/Unit`. |
+| 6 | Integration Testing | Terpenuhi | Pengujian alur API lengkap pada `tests/Feature`. |
 
 ---
 
